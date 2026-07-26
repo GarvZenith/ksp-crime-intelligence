@@ -1,0 +1,21 @@
+id,name,region,lat,lon,population,urbanization_index
+1,Bengaluru City,Bengaluru Division,12.9716,77.5946,9621551,0.95
+2,Bengaluru Rural,Bengaluru Division,13.2846,77.61,990923,0.45
+3,Mysuru,Mysuru Division,12.2958,76.6394,3001127,0.62
+4,Mangaluru,Mysuru Division,12.9141,74.856,2089649,0.58
+5,Hubballi-Dharwad,Belagavi Division,15.3647,75.124,1847023,0.57
+6,Belagavi,Belagavi Division,15.8497,74.4977,4779661,0.4
+7,Kalaburagi,Kalaburagi Division,17.3297,76.8343,2566326,0.38
+8,Ballari,Kalaburagi Division,15.1394,76.9214,2452595,0.42
+9,Shivamogga,Belagavi Division,13.9299,75.5681,1752753,0.44
+10,Tumakuru,Bengaluru Division,13.3379,77.1173,2678980,0.41
+11,Vijayapura,Belagavi Division,16.8302,75.71,2177331,0.35
+12,Davanagere,Belagavi Division,14.4644,75.9218,1945497,0.43
+13,Udupi,Mysuru Division,13.3409,74.7421,1177361,0.48
+14,Hassan,Mysuru Division,13.0068,76.0996,1776421,0.36
+15,Mandya,Mysuru Division,12.5218,76.8951,1805769,0.34
+16,Raichur,Kalaburagi Division,16.212,77.3439,1928812,0.3
+17,Bidar,Kalaburagi Division,17.9104,77.5199,1703300,0.32
+18,Chitradurga,Bengaluru Division,14.2251,76.398,1659456,0.33
+19,Kolar,Bengaluru Division,13.1357,78.1326,1536401,0.37
+20,Dakshina Kannada,Mysuru Division,12.8438,75.2479,2083625,0.52

@@ -1,0 +1,88 @@
+UnitID,UnitName,TypeID,ParentUnit,NationalityID,StateID,DistrictID,Active
+1,Bengaluru Extension PS,1,0,1,1,1,1
+2,Bengaluru MG Road PS,1,0,1,1,1,1
+3,Bengaluru West PS,1,0,1,1,1,1
+4,Bengaluru South PS,1,0,1,1,1,1
+5,Bengaluru Gandhi Nagar PS,1,0,1,1,1,1
+6,Bengaluru Traffic PS,1,0,1,1,1,1
+7,Bengaluru Rural PS,1,0,1,1,1,1
+8,Bengaluru North PS,1,0,1,1,1,1
+9,Bengaluru Rural PS,1,0,1,1,2,1
+10,Bengaluru Town PS,1,0,1,1,2,1
+11,Bengaluru MG Road PS,1,0,1,1,2,1
+12,Bengaluru Traffic PS,1,0,1,1,2,1
+13,Bengaluru Extension PS,1,0,1,1,2,1
+14,Bengaluru South PS,1,0,1,1,2,1
+15,Mysuru Camp PS,1,0,1,1,3,1
+16,Mysuru Rural PS,1,0,1,1,3,1
+17,Mysuru South PS,1,0,1,1,3,1
+18,Mysuru MG Road PS,1,0,1,1,3,1
+19,Mysuru Market PS,1,0,1,1,3,1
+20,Mysuru West PS,1,0,1,1,3,1
+21,Mangaluru Extension PS,1,0,1,1,4,1
+22,Mangaluru Town PS,1,0,1,1,4,1
+23,Mangaluru Rural PS,1,0,1,1,4,1
+24,Mangaluru MG Road PS,1,0,1,1,4,1
+25,Mangaluru West PS,1,0,1,1,4,1
+26,Hubballi Rural PS,1,0,1,1,5,1
+27,Hubballi West PS,1,0,1,1,5,1
+28,Hubballi South PS,1,0,1,1,5,1
+29,Hubballi Traffic PS,1,0,1,1,5,1
+30,Hubballi Market PS,1,0,1,1,5,1
+31,Belagavi MG Road PS,1,0,1,1,6,1
+32,Belagavi West PS,1,0,1,1,6,1
+33,Belagavi Extension PS,1,0,1,1,6,1
+34,Kalaburagi Extension PS,1,0,1,1,7,1
+35,Kalaburagi Rural PS,1,0,1,1,7,1
+36,Kalaburagi West PS,1,0,1,1,7,1
+37,Kalaburagi MG Road PS,1,0,1,1,7,1
+38,Ballari Traffic PS,1,0,1,1,8,1
+39,Ballari North PS,1,0,1,1,8,1
+40,Ballari MG Road PS,1,0,1,1,8,1
+41,Ballari Extension PS,1,0,1,1,8,1
+42,Shivamogga Camp PS,1,0,1,1,9,1
+43,Shivamogga North PS,1,0,1,1,9,1
+44,Shivamogga Market PS,1,0,1,1,9,1
+45,Tumakuru Rural PS,1,0,1,1,10,1
+46,Tumakuru North PS,1,0,1,1,10,1
+47,Tumakuru West PS,1,0,1,1,10,1
+48,Vijayapura Town PS,1,0,1,1,11,1
+49,Vijayapura East PS,1,0,1,1,11,1
+50,Vijayapura Camp PS,1,0,1,1,11,1
+51,Vijayapura Rural PS,1,0,1,1,11,1
+52,Davanagere MG Road PS,1,0,1,1,12,1
+53,Davanagere Market PS,1,0,1,1,12,1
+54,Davanagere Rural PS,1,0,1,1,12,1
+55,Udupi Traffic PS,1,0,1,1,13,1
+56,Udupi Gandhi Nagar PS,1,0,1,1,13,1
+57,Udupi Market PS,1,0,1,1,13,1
+58,Udupi Extension PS,1,0,1,1,13,1
+59,Hassan West PS,1,0,1,1,14,1
+60,Hassan Extension PS,1,0,1,1,14,1
+61,Hassan Camp PS,1,0,1,1,14,1
+62,Hassan South PS,1,0,1,1,14,1
+63,Mandya Extension PS,1,0,1,1,15,1
+64,Mandya East PS,1,0,1,1,15,1
+65,Mandya West PS,1,0,1,1,15,1
+66,Mandya South PS,1,0,1,1,15,1
+67,Raichur Market PS,1,0,1,1,16,1
+68,Raichur Extension PS,1,0,1,1,16,1
+69,Raichur MG Road PS,1,0,1,1,16,1
+70,Raichur Rural PS,1,0,1,1,16,1
+71,Raichur East PS,1,0,1,1,16,1
+72,Bidar Rural PS,1,0,1,1,17,1
+73,Bidar North PS,1,0,1,1,17,1
+74,Bidar Town PS,1,0,1,1,17,1
+75,Bidar Extension PS,1,0,1,1,17,1
+76,Chitradurga Camp PS,1,0,1,1,18,1
+77,Chitradurga East PS,1,0,1,1,18,1
+78,Chitradurga Town PS,1,0,1,1,18,1
+79,Chitradurga Rural PS,1,0,1,1,18,1
+80,Kolar East PS,1,0,1,1,19,1
+81,Kolar Rural PS,1,0,1,1,19,1
+82,Kolar Town PS,1,0,1,1,19,1
+83,Dakshina Rural PS,1,0,1,1,20,1
+84,Dakshina Extension PS,1,0,1,1,20,1
+85,Dakshina East PS,1,0,1,1,20,1
+86,Dakshina West PS,1,0,1,1,20,1
+87,Dakshina Market PS,1,0,1,1,20,1

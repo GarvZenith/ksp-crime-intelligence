@@ -1,0 +1,13 @@
+CrimeSubHeadID,CrimeHeadID,CrimeHeadName,SeqID
+1,2,Theft,1
+2,2,Burglary,2
+3,2,Vehicle Theft,3
+4,2,Chain Snatching,4
+5,2,Robbery,5
+6,1,Assault,6
+7,3,Cybercrime,7
+8,3,Fraud,8
+9,4,Drug Offense,9
+10,2,Extortion,10
+11,1,Kidnapping,11
+12,1,Murder,12

@@ -1,0 +1,48 @@
+{
+  "defaults": {
+    "project": 2,
+    "env": 1
+  },
+  "actives": {
+    "project": 2,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "44917000000020001",
+      "name": "KSPIntel",
+      "domain": {
+        "id": "50044273329",
+        "name": "kspintel-60078829443.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60078829443",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "id": "44917000000020027",
+      "name": "KSPIntel",
+      "domain": {
+        "id": "50044336753",
+        "name": "kspintel-60078829443.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60078829443",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}

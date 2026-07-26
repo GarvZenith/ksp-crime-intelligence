@@ -1,0 +1,42 @@
+# ---- Python / backend ----
+backend/.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+backend/ksp.db
+*.sqlite3
+
+# ---- Node / frontend ----
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-error.log*
+
+# ---- env / secrets ----
+.env
+.env.*
+!.env.example
+*.local
+
+# ---- Catalyst ----
+.catalyst/
+catalyst-cli-*.log
+
+# ---- editor / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# ---- generated data (regenerated via scripts) ----
+# CSVs ko repo mein rakhna hai taaki deploy par seed ho — isliye ignore NAHI kar rahe.
+# Agar bahut bhaari ho to ye uncomment karo:
+# backend/data/*.csv
+# backend/data/erd/*.csv
+
+# QA render images
+docs/*.jpg

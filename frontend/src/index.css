@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-base text-slate-200 font-sans antialiased;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(34, 211, 238, 0.08), transparent),
+    linear-gradient(rgba(28, 41, 64, 0.22) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(28, 41, 64, 0.22) 1px, transparent 1px);
+  background-size: 100% 100%, 42px 42px, 42px 42px;
+}
+
+/* ---------- glass panel ---------- */
+.panel {
+  @apply rounded-xl border border-edge bg-panel/70 backdrop-blur-md;
+}
+.panel-title {
+  @apply text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500;
+}
+
+/* ---------- cyan glow accents ---------- */
+.glow-line {
+  background: linear-gradient(90deg, transparent, rgba(34, 211, 238, 0.7), transparent);
+  height: 1px;
+}
+.text-glow {
+  text-shadow: 0 0 12px rgba(34, 211, 238, 0.55);
+}
+
+/* ---------- pulsing red-zone ring (hotspots / alerts) ---------- */
+@keyframes pulse-ring {
+  0% { transform: scale(0.6); opacity: 0.9; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+.pulse-dot { @apply relative inline-flex h-2.5 w-2.5; }
+.pulse-dot::before {
+  content: "";
+  @apply absolute inline-flex h-full w-full rounded-full bg-danger;
+  animation: pulse-ring 1.6s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+.pulse-dot::after {
+  content: "";
+  @apply relative inline-flex h-2.5 w-2.5 rounded-full bg-danger;
+}
+
+/* ---------- scanline sweep (topbar) ---------- */
+@keyframes scan {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100vw); }
+}
+.scanline {
+  @apply pointer-events-none absolute top-0 h-px w-40;
+  background: linear-gradient(90deg, transparent, rgba(34, 211, 238, 0.8), transparent);
+  animation: scan 7s linear infinite;
+}
+
+/* ---------- leaflet dark fixes ---------- */
+.leaflet-container { @apply bg-base font-sans; }
+.leaflet-popup-content-wrapper, .leaflet-popup-tip {
+  @apply bg-panel text-slate-200 border border-edge;
+}
+
+/* map hotspot pulse marker */
+.hotspot-ring {
+  border-radius: 9999px;
+  border: 2px solid rgba(244, 63, 94, 0.8);
+  animation: pulse-ring 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+/* thin scrollbars */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { @apply rounded bg-edge; }
+::-webkit-scrollbar-track { background: transparent; }
